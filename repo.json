@@ -17,7 +17,7 @@
       "size": 47760,
       "supportedOS": [
   { "minimum": "15.0", "maximum": "15.0" },
-  { "minimum": "27.3", "maximum": "27.3" }
+  { "minimum": "99.0.0", "maximum": "99.0.0" }
 ]
     }
   ]
