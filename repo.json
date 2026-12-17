@@ -3,7 +3,6 @@
   "identifier": "com.mkrepository.5013repo",
   "name": "MK Repository",
   "description": "Patch cho 5013",
-  "icon": "assets/logo.png",
   "packages": [
     {
       "identifier": "aim-head-antena-ffvn",
@@ -13,13 +12,13 @@
       "version": "1.0.0",
       "summary": "TeLeGram @maimaiiuem1",
       "publishedAt": "2026-12-18T00:00:00Z",
-      "icon": "assets/logo.png",
       "download": "packages/AIM_HEAD_ANTENA_FFVN.5013",
       "sha256": "69d61a73b2cbad3d0361fb8327284ecb5c9a07bad57594faf4677f3e4062e5d9",
       "size": 47760,
       "supportedOS": [
-        { "minimum": "15.0", "maximum": "27.3" }
-      ]
+  { "minimum": "15.0", "maximum": "15.0" },
+  { "minimum": "27.3", "maximum": "27.3" }
+]
     }
   ]
 }
