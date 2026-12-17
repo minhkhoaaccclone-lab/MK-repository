@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "identifier": "com.tenban.5013repo",
-  "name": "Kho Patch Của Tui",
+  "identifier": "com.mkrepository.5013repo",
+  "name": "MK Repository",
   "description": "Patch cho 5013",
   "packages": [
     {
       "identifier": "aim-head-antena-ffvn",
       "kind": "patch",
       "name": "AIM HEAD ANTENA FFVN",
-      "author": "TenBan",
+      "author": "tele: maimaiiuem1",
       "version": "1.0.0",
       "summary": "Patch AIM HEAD ANTENA FFVN",
       "publishedAt": "2026-12-18T00:00:00Z",
