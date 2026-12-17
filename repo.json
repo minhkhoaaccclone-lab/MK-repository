@@ -16,8 +16,7 @@
       "sha256": "69d61a73b2cbad3d0361fb8327284ecb5c9a07bad57594faf4677f3e4062e5d9",
       "size": 47760,
       "supportedOS": [
-  { "minimum": "15.0", "maximum": "15.0" },
-  { "minimum": "99.0.0", "maximum": "99.0.0" }
+  { "minimum": "15.0", "maximum": "27.3" }
 ]
     }
   ]
