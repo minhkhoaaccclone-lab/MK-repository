@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "identifier": "com.tenban.5013repo",
+  "name": "Kho Patch Của Tui",
+  "description": "Patch cho 5013",
+  "packages": [
+    {
+      "identifier": "aim-head-antena-ffvn",
+      "kind": "patch",
+      "name": "AIM HEAD ANTENA FFVN",
+      "author": "TenBan",
+      "version": "1.0.0",
+      "summary": "Patch AIM HEAD ANTENA FFVN",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "download": "packages/AIM_HEAD_ANTENA_FFVN.5013",
+      "sha256": "69d61a73b2cbad3d0361fb8327284ecb5c9a07bad57594faf4677f3e4062e5d9",
+      "size": 47760,
+      "supportedOS": [
+        { "minimum": "17.0", "maximum": "18.7.1" }
+      ]
+    }
+  ]
+}
